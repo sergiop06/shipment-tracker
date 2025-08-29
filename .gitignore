@@ -8,6 +8,17 @@ build/
 .env
 .env.*
 
+# Python virtual environments
+venv/
+.env/
+.env.*
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+dist/
+build/
+
 # Docker
 *.log
 docker-compose.override.yml
